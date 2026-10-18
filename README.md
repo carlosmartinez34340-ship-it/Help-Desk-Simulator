@@ -8,7 +8,8 @@ Task: Creating a simulated ticketing system by creating and resolving tickets fo
 4. Make tickets in osTicket for as user
 5. view tickets as Help Desk & complete tickets
 
-!image.png
+<img width="1230" height="1174" alt="image" src="https://github.com/user-attachments/assets/d74d6f00-a89d-4aef-ba8d-d16ba93f88d7" />
+
 
 Issues: 
 
@@ -22,12 +23,16 @@ Insure Iso file is attached to primary port
 
 ### 2022 Windows Server VM
 
-!image.png
+<img width="1018" height="685" alt="image" src="https://github.com/user-attachments/assets/a3627953-2be7-4309-b1fe-74905333f31b" />
+
 
 ---
 
 ### Windows VM as user David Finn - Dfinn49-
-!image.png
+
+<img width="1826" height="766" alt="image" src="https://github.com/user-attachments/assets/8f3c91f2-8e7f-4d84-a15a-eae106793e16" />
+
+
 ### Physical Windows 11 machine as user Ava Summers
 
 ## Step 2: Create Tickets as David Finn & Ava Summers
