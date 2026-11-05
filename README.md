@@ -35,4 +35,13 @@ Insure Iso file is attached to primary port
 
 ### Physical Windows 11 machine as user Ava Summers
 
-## Step 2: Create Tickets as David Finn & Ava Summers
+## Step 2: Turn Windows Server into Domain Controller and setting a static IP address  
+
+<img width="1020" height="779" alt="image" src="https://github.com/user-attachments/assets/7738639c-aa61-43e6-a4d3-19d0f36e64f3" />
+
+<img width="765" height="454" alt="image" src="https://github.com/user-attachments/assets/b1b25914-c564-494d-96f5-0cd34b1d77d4" />
+
+
+By setting the IP address as static domain clients know where to find the domain controller
+
+
