@@ -8,7 +8,8 @@ Task: Creating a simulated ticketing system by creating and resolving tickets fo
 4. Make tickets in osTicket for as user
 5. view tickets as Help Desk & complete tickets
 
-<img width="1230" height="1174" alt="image" src="https://github.com/user-attachments/assets/d74d6f00-a89d-4aef-ba8d-d16ba93f88d7" />
+<img width="851" height="897" alt="image" src="https://github.com/user-attachments/assets/02e993cc-18b4-4eac-828e-22d51ab9c6f4" />
+
 
 
 Issues: 
@@ -47,5 +48,13 @@ Windows server needs to be a Domain Controller to manage user accounts, computer
 
 
 By setting the IP address as static domain clients know where to find the domain controller
+
+---
+
+
+Add the Windows 11 machine to Domain Controller
+
+<img width="1020" height="826" alt="image" src="https://github.com/user-attachments/assets/5086a473-98bc-469e-b14e-56789f2acb98" />
+
 
 
