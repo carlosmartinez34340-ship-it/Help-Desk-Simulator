@@ -8,7 +8,7 @@ Task: Creating a simulated ticketing system by creating and resolving tickets fo
 4. Make tickets in osTicket for as user
 5. view tickets as Help Desk & complete tickets
 
-<img width="851" height="897" alt="image" src="https://github.com/user-attachments/assets/02e993cc-18b4-4eac-828e-22d51ab9c6f4" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/02e993cc-18b4-4eac-828e-22d51ab9c6f4" />
 
 
 
@@ -24,37 +24,43 @@ Insure Iso file is attached to primary port
 
 ### 2022 Windows Server VM
 
-<img width="1018" height="685" alt="image" src="https://github.com/user-attachments/assets/a3627953-2be7-4309-b1fe-74905333f31b" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a3627953-2be7-4309-b1fe-74905333f31b" />
 
 
 ---
 
 ### Windows VM as user David Finn - Dfinn49-
 
-<img width="1826" height="766" alt="image" src="https://github.com/user-attachments/assets/8f3c91f2-8e7f-4d84-a15a-eae106793e16" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/8f3c91f2-8e7f-4d84-a15a-eae106793e16" />
 
 
 ### Physical Windows 11 machine as user Ava Summers
 
-## Step 2: Turn Windows Server into Domain Controller and setting a static IP address  
-
-<img width="1020" height="779" alt="image" src="https://github.com/user-attachments/assets/7738639c-aa61-43e6-a4d3-19d0f36e64f3" />
-
+## S  tep 2: Turn Windows Server into Domain Controller and setting a static IP address
 Windows server needs to be a Domain Controller to manage user accounts, computers, and security through a network
 
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/7738639c-aa61-43e6-a4d3-19d0f36e64f3" />
+
+
+
 ---
-
-<img width="765" height="454" alt="image" src="https://github.com/user-attachments/assets/b1b25914-c564-494d-96f5-0cd34b1d77d4" />
-
-
 By setting the IP address as static domain clients know where to find the domain controller
 
----
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/b1b25914-c564-494d-96f5-0cd34b1d77d4" />
 
+---
+Before adding the windows machine to the Domain Controller, the Windows machine has to point to the DNS.
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/92efbcc3-36a6-404f-a78a-0d5ca8c0eba9" />
 
 Add the Windows 11 machine to Domain Controller
 
-<img width="1020" height="826" alt="image" src="https://github.com/user-attachments/assets/5086a473-98bc-469e-b14e-56789f2acb98" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/5086a473-98bc-469e-b14e-56789f2acb98" />
+
+Now that the windows 11 machine has been added, we can now check if Domain Controllers side and verify.
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a2e1cc6c-833a-43af-80a8-0129925cab0d" />
+
+<img width="349" height="126" alt="image" src="https://github.com/user-attachments/assets/4ea7a9a0-3705-4b62-b266-128e7a6e27ee" />
 
 
 
