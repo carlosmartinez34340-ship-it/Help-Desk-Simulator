@@ -2,19 +2,23 @@
 Hands on lab demonstrating tier 1 help desk skills: Creating & setting up Active Directory Domain controller, creation of user windows account, connectivity of Windows user account to Active Directory computers and users, and documentation using ServiceNow
 
 
-# Skills demonstrated
+## Skills demonstrated
 Active Directory (passwords resets, lock/unlock user account, configure user attributes)
 Troubleshooting and Validation 
 Clear communication with end user
 Practice of realistic IT ticket life cycle
 
 
-# Lab Environment
+## Lab Environment
 Virtual Machines: Oracle VirtualBox 
 Domain controller: Windows Server 2022
 Windows client: Windows 11
 Tickets: ServiceNow
 
+## Network
+Domain Controller: 192.168.56.10 (static)
+Clients: Same range as Domain controller
+DNS points to Domain Controller
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/02e993cc-18b4-4eac-828e-22d51ab9c6f4" />
 
