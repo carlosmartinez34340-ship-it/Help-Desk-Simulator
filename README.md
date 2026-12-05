@@ -1,12 +1,5 @@
-# Help-Desk-Simulator
-Help Desk Simulator for documentation and practice
-Task: Creating a simulated ticketing system by creating and resolving tickets for users as Help Desk. As well as, creating a Windows server, users, and VMs.
-
-1. osTicket for tickets and documentation 
-2. Create Windows server for admin access over users
-3. Create users and VMs
-4. Make tickets in osTicket for as user
-5. view tickets as Help Desk & complete tickets
+# Help-Desk-Simulator  
+Hands on lab demonstrating tier 1 help desk skills: Creating & setting up Active Directory Domain controller, creation of user windows account, connectivity of Windows user account to Active Directory computers and users, 
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/02e993cc-18b4-4eac-828e-22d51ab9c6f4" />
 
