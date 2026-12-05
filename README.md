@@ -10,20 +10,14 @@ Hands on lab demonstrating tier 1 help desk skills: Creating & setting up Active
 
 
 ## Lab Environment
-Virtual Machines: Oracle VirtualBox 
-
-Domain controller: Windows Server 2022
-
-Windows client: Windows 11
-
-Tickets: ServiceNow
-
+Virtual Machines: Oracle VirtualBox <br>
+Domain controller: Windows Server 2022<br>
+Windows client: Windows 11<br>
+Tickets: ServiceNow<br>
 ## Network
-Domain Controller: 192.168.56.10 (static)
-
-Clients: Same range as Domain controller
-
-DNS points to Domain Controller
+Domain Controller: 192.168.56.10 (static)<br>
+Clients: Same range as Domain controller<br>
+DNS points to Domain Controller<br>
 
 
 
