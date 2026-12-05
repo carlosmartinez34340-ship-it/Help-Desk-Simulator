@@ -1,5 +1,5 @@
 # Help-Desk-Simulator  
-Hands on lab demonstrating tier 1 help desk skills: Creating & setting up Active Directory Domain controller, creation of user windows account, connectivity of Windows user account to Active Directory computers and users, 
+Hands on lab demonstrating tier 1 help desk skills: Creating & setting up Active Directory Domain controller, creation of user windows account, connectivity of Windows user account to Active Directory computers and users, and documentation using ServiceNow
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/02e993cc-18b4-4eac-828e-22d51ab9c6f4" />
 
