@@ -4,9 +4,9 @@ Hands on lab demonstrating tier 1 help desk skills: Creating & setting up Active
 
 ## Skills demonstrated
 -Active Directory (passwords resets, lock/unlock user account, configure user attributes)<br>
--Troubleshooting and Validation 
--Clear communication with end user
--Practice of realistic IT ticket life cycle
+-Troubleshooting and Validation <br>
+-Clear communication with end user<br>
+-Practice of realistic IT ticket life cycle<br>
 
 
 ## Lab Environment
