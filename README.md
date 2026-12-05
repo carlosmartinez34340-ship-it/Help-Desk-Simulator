@@ -1,4 +1,4 @@
-# Help-Desk-Simulator  
+s# Help-Desk-Simulator  
 Hands on lab demonstrating tier 1 help desk skills: Creating & setting up Active Directory Domain controller, creation of user windows account, connectivity of Windows user account to Active Directory computers and users, and documentation using ServiceNow
 
 
@@ -23,7 +23,8 @@ DNS points to Domain Controller<br>
 ## Diagram
 
 <p align="center">
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/02e993cc-18b4-4eac-828e-22d51ab9c6f4" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/12cdf039-d242-4488-9365-c9b1761fef9d" />
+
 </p>
 
 
