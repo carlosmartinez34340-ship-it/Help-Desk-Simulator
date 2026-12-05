@@ -29,11 +29,10 @@ DNS points to Domain Controller<br>
 
 ## Investigation
 
-## Images of VM & DC
+## Images of VMs & DC
 
 <p align="center">
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a3627953-2be7-4309-b1fe-74905333f31b" />
-
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/8f3c91f2-8e7f-4d84-a15a-eae106793e16" />
 </p>
 
