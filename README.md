@@ -40,14 +40,14 @@ Created and updated ticket for ServiceNow(PDI)
 ## Images of VMs, DC, and ServiceNow 
 
 <p align="center">
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a3627953-2be7-4309-b1fe-74905333f31b" />
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/8f3c91f2-8e7f-4d84-a15a-eae106793e16" />
+<img width="430" height="430" alt="image" src="https://github.com/user-attachments/assets/a3627953-2be7-4309-b1fe-74905333f31b" />
+<img width="430" height="430" alt="image" src="https://github.com/user-attachments/assets/8f3c91f2-8e7f-4d84-a15a-eae106793e16" />
 </p>
 
 <p align="center">
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/7738639c-aa61-43e6-a4d3-19d0f36e64f3" />
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a2e1cc6c-833a-43af-80a8-0129925cab0d" />
+<img width="430" height="430" alt="image" src="https://github.com/user-attachments/assets/7738639c-aa61-43e6-a4d3-19d0f36e64f3" />
+<img width="430" height="430" alt="image" src="https://github.com/user-attachments/assets/a2e1cc6c-833a-43af-80a8-0129925cab0d" />
 </p>
 
-<img width="1226" height="509" alt="image" src="https://github.com/user-attachments/assets/c7265fbd-d608-4e08-9ef6-aff2145a9737" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/c7265fbd-d608-4e08-9ef6-aff2145a9737" />
 
