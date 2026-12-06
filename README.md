@@ -48,6 +48,6 @@ Created and updated ticket for ServiceNow(PDI)
 <img width="430" height="430" alt="image" src="https://github.com/user-attachments/assets/7738639c-aa61-43e6-a4d3-19d0f36e64f3" />
 <img width="430" height="430" alt="image" src="https://github.com/user-attachments/assets/a2e1cc6c-833a-43af-80a8-0129925cab0d" />
 </p>
-
+<p align="center">
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/c7265fbd-d608-4e08-9ef6-aff2145a9737" />
-
+</p>
