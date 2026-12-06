@@ -28,9 +28,16 @@ DNS points to Domain Controller<br>
 </p>
 
 
-## Investigation
+## ServiceNow Incident Management Practice
 
-## Images of VMs & DC
+Created and updated ticket for ServiceNow(PDI)
+### Focus areas
+
+- Clear and short descriptions <br>
+- Setting appropriate Impact, Urgency, and Priority
+- Adding the necessary notes for work notes
+
+## Images of VMs, DC, and ServiceNow 
 
 <p align="center">
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a3627953-2be7-4309-b1fe-74905333f31b" />
@@ -41,3 +48,6 @@ DNS points to Domain Controller<br>
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/7738639c-aa61-43e6-a4d3-19d0f36e64f3" />
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a2e1cc6c-833a-43af-80a8-0129925cab0d" />
 </p>
+
+<img width="1226" height="509" alt="image" src="https://github.com/user-attachments/assets/c7265fbd-d608-4e08-9ef6-aff2145a9737" />
+
